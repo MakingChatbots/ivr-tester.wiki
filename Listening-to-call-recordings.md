@@ -1,4 +1,4 @@
-# Listening to call recordings using Audacity
+These instructions use Audacity
 
 ## Opening a call
 
