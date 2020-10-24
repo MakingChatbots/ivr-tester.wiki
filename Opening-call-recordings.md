@@ -1,4 +1,4 @@
-These instructions use Audacity
+These instructions use [Audacity](https://www.audacityteam.org/).
 
 ## Opening a call
 
